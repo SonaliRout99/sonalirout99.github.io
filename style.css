@@ -111,6 +111,9 @@ nav {
 }
 
 .action-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     color: var(--accent);
     text-decoration: none;
     font-weight: 600;
@@ -157,11 +160,10 @@ a:hover {
     text-decoration: underline;
 }
 
-/* Scrollable News Box */
+/* Full Expanded News Box (No Scrolling) */
 .news-box {
-    max-height: 240px;
-    overflow-y: auto;
-    padding-right: 10px;
+    max-height: none;
+    overflow-y: visible;
     border-left: 2px solid var(--border);
     padding-left: 16px;
 }
