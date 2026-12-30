@@ -4,150 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sonali Rout</title>
-    <style>
-        body {
-            font-family: "Georgia", "Times New Roman", serif;
-            background-color: #ffffff;
-            color: #111111;
-            max-width: 800px;
-            margin: 50px auto;
-            padding: 0 20px;
-            line-height: 1.65;
-        }
-        /* Minimal Top Navigation */
-        nav {
-            border-bottom: 1px solid #111111;
-            padding-bottom: 12px;
-            margin-bottom: 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-        nav .site-title {
-            font-weight: bold;
-            font-size: 1.2rem;
-            text-decoration: none;
-            color: #111111;
-        }
-        nav .links a {
-            margin-left: 15px;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            font-size: 0.9rem;
-            color: #111111;
-            text-decoration: none;
-        }
-        nav .links a:hover {
-            text-decoration: underline;
-        }
-        /* Header Section */
-        .header {
-            display: flex;
-            gap: 30px;
-            align-items: flex-start;
-            margin-bottom: 35px;
-            flex-wrap: wrap;
-        }
-        .header img {
-            width: 150px;
-            height: 150px;
-            object-fit: cover;
-            filter: grayscale(100%);
-            border: 1px solid #111111;
-        }
-        .header-text {
-            flex: 1;
-            min-width: 260px;
-        }
-        .header-text h1 {
-            margin: 0 0 8px 0;
-            font-size: 1.95rem;
-            font-weight: normal;
-        }
-        .subtitle {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            font-size: 0.95rem;
-            color: #333333;
-            margin-bottom: 14px;
-            line-height: 1.5;
-        }
-        .profile-links a {
-            display: inline-block;
-            margin-right: 10px;
-            margin-bottom: 6px;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            font-size: 0.85rem;
-            color: #111111;
-            border: 1px solid #111111;
-            padding: 3px 10px;
-            text-decoration: none;
-        }
-        .profile-links a:hover {
-            background-color: #111111;
-            color: #ffffff;
-        }
-        /* Sections */
-        section {
-            scroll-margin-top: 25px;
-        }
-        h2 {
-            font-size: 1.2rem;
-            font-weight: normal;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            border-bottom: 1px solid #cccccc;
-            padding-bottom: 5px;
-            margin-top: 40px;
-            margin-bottom: 16px;
-        }
-        h3 {
-            font-size: 1.02rem;
-            font-weight: bold;
-            margin-top: 20px;
-            margin-bottom: 8px;
-        }
-        ul {
-            padding-left: 18px;
-        }
-        li {
-            margin-bottom: 12px;
-        }
-        .sub-list {
-            margin-top: 6px;
-            margin-bottom: 6px;
-        }
-        .sub-list li {
-            margin-bottom: 4px;
-            font-size: 0.96rem;
-        }
-        a {
-            color: #111111;
-            text-decoration: underline;
-        }
-        a:hover {
-            background-color: #111111;
-            color: #ffffff;
-            text-decoration: none;
-        }
-        .skills-grid p {
-            margin: 6px 0;
-            font-size: 0.96rem;
-        }
-        .date {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            font-size: 0.88rem;
-            color: #555555;
-        }
-        footer {
-            margin-top: 60px;
-            padding-top: 15px;
-            border-top: 1px solid #111111;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            font-size: 0.8rem;
-            color: #555555;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -163,89 +20,19 @@
         </div>
     </nav>
 
-    <div class="header">
-        <img src="profile.jpg" alt="Sonali Rout" onerror="this.style.display='none'">
-        <div class="header-text">
-            <h1>Sonali Rout</h1>
-            <div class="subtitle">
-                Ph.D. Candidate, School of Information Technology<br>
-                Indian Institute of Technology Delhi (IITD)<br>
-                Advisor: Prof. Vireshwar Kumar &bull; <a href="mailto:sonalirout105@gmail.com">sonalirout105@gmail.com</a>
-            </div>
-            <p>
-                I am a Ph.D. candidate at IIT Delhi researching <strong>UAV Security</strong>, <strong>Runtime Integrity Verification</strong>, <strong>Control-Flow Integrity (CFI)</strong>, <strong>Control Flow Attestation</strong>, <strong>Remote Attestation</strong>, and <strong>Networks and System Security</strong>. My current work focuses on trusted runtime verification using OP-TEE on embedded platforms and lightweight attestation protocols for multi-UAV swarm systems.
-            </p>
-            <div class="profile-links">
-                <a href="cv.pdf">CV</a>
-                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
-                <a href="https://github.com" target="_blank">GitHub</a>
-                <a href="mailto:sonalirout105@gmail.com">Email</a>
-            </div>
-        </div>
-    </div>
+    <!-- Each module loads into its placeholder below -->
+    <div id="header-slot"></div>
+    <div id="activities-slot"></div>
+    <div id="projects-slot"></div>
+    <div id="publications-slot"></div>
+    <div id="education-slot"></div>
+    <div id="awards-slot"></div>
+    <div id="skills-slot"></div>
 
-    <section id="activities">
-        <h2>Academic Activities (2026)</h2>
-        <ul>
-            <li><span class="date">[Dec 6–9, 2026]</span> Participated in <strong>ACM India IndiCS Seminar 5</strong>, <em>"Designing Private and Secure Systems for Humans,"</em> held at Infosys Mangaluru.</li>
-            <li><span class="date">[Oct 2026]</span> Received <strong>Second Runner-up Prize</strong> for Research Poster Presentation at <strong>Google Day @ IIT Delhi</strong>.</li>
-            <li><span class="date">[Oct 2026]</span> Presented a <strong>Three-Minute Research Talk</strong> at the <strong>IIT Delhi Open House</strong>.</li>
-            <li><span class="date">[2026]</span> Presented the research poster <em>"Policy-Guided Enforcement in Unmanned Aerial Vehicles"</em> at <strong>VehicleSec '26</strong>, held alongside the USENIX Security Symposium, Baltimore, USA.</li>
-        </ul>
-    </section>
+    <footer>
+        Sonali Rout &bull; Last updated December 2026
+    </footer>
 
-    <section id="projects">
-        <h2>Research &amp; Course Projects</h2>
-        
-        <h3>Ph.D. Research Projects (Ongoing)</h3>
-        <ul>
-            <li>
-                <strong>Trusted Runtime Attestation for UAV Navigation Systems</strong>
-                <ul class="sub-list">
-                    <li>Designed OP-TEE based runtime integrity verification on NVIDIA Jetson.</li>
-                    <li>Developing secure GPS integrity validation against spoofing attacks.</li>
-                    <li>Investigating control-flow attestation for PX4 / ArduPilot modules.</li>
-                </ul>
-            </li>
-            <li>
-                <strong>Scalable Remote Attestation for Swarm UAV Platforms</strong>
-                <ul class="sub-list">
-                    <li>Designing lightweight collective attestation protocols for multi-UAV systems.</li>
-                    <li>Evaluating trust establishment under dynamic swarm topology.</li>
-                </ul>
-            </li>
-        </ul>
-
-        <h3>Course Projects (IIT Delhi)</h3>
-        <ul>
-            <li><strong>Privacy Preservation in Federated Learning using Trusted Execution Environment</strong> &mdash; <em>COL788: Advanced Embedded Systems</em></li>
-            <li><strong>Spoofing Email in Sender Authentication in IIT Delhi Webmail</strong> &mdash; <em>SIL765: Network and System Security</em></li>
-            <li><strong>Implementing Systolic Arrays</strong> &mdash; <em>COL718: Architecture of High Performance Computing</em></li>
-        </ul>
-    </section>
-
-    <section id="publications">
-        <h2>Publications &amp; Presentations</h2>
-        <ul>
-            <li>
-                <strong>Policy-Guided Enforcement in Unmanned Aerial Vehicles</strong><br>
-                <strong>S. Rout</strong>, V. Kumar<br>
-                <em>VehicleSec, 4th USENIX Symposium on Vehicle Security and Privacy (Poster)</em>, 2026.
-            </li>
-            <li>
-                <strong>Unfolding Challenges in Securing and Regulating Unmanned Air Vehicles</strong><br>
-                <strong>S. Rout</strong>, V. Kumar<br>
-                <em>arXiv preprint</em>, 2025.
-            </li>
-            <li>
-                <strong>Secure Video Steganographic Model Using Framelet Transform and Elliptic Curve Cryptography</strong><br>
-                <strong>S. Rout</strong>, R.K. Mohapatra<br>
-                <em>Multimedia Tools and Applications</em>, vol. 83, no. 9, pp. 25191–25212, 2024, Springer.
-            </li>
-            <li>
-                <strong>Hiding Sensitive Information in Surveillance Video Without Affecting Nefarious Activity Detection</strong><br>
-                <strong>S. Rout</strong>, R.K. Mohapatra<br>
-                <em>Proc. 2nd Int. Conf. Artificial Intelligence and Signal Processing (AISP)</em>, pp. 1–6, 2022, IEEE.
-            </li>
-            <li>
-                <strong>Video Steganography Using Curvelet Transform and Elliptic Curve Cryptography</strong><br>
+    <script src="app.js"></script>
+</body>
+</html>
