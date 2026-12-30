@@ -1,24 +1,23 @@
-const modules = [
+const sections = [
     { slot: "header-slot", file: "sections/header.html" },
-    { slot: "activities-slot", file: "sections/activities.html" },
-    { slot: "projects-slot", file: "sections/projects.html" },
-    { slot: "publications-slot", file: "sections/publications.html" },
+    { slot: "news-slot", file: "sections/news.html" },
     { slot: "education-slot", file: "sections/education.html" },
     { slot: "awards-slot", file: "sections/awards.html" },
-    { slot: "skills-slot", file: "sections/skills.html" }
+    { slot: "publications-slot", file: "sections/publications.html" },
+    { slot: "projects-slot", file: "sections/projects.html" }
 ];
 
 Promise.all(
-    modules.map(async ({ slot, file }) => {
-        const res = await fetch(file);
-        if (res.ok) {
-            document.getElementById(slot).innerHTML = await res.text();
+    sections.map(async ({ slot, file }) => {
+        const response = await fetch(file);
+        const container = document.getElementById(slot);
+        if (response.ok && container) {
+            container.innerHTML = await response.text();
         }
     })
 ).then(() => {
-    // Scroll to section anchor if URL contains a hash (e.g., #publications)
     if (window.location.hash) {
-        const target = document.querySelector(window.location.hash);
-        if (target) target.scrollIntoView();
+        const el = document.querySelector(window.location.hash);
+        if (el) el.scrollIntoView();
     }
 });
