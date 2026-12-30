@@ -80,8 +80,8 @@ nav {
 }
 
 .profile-photo {
-    width: 210px;
-    height: 240px;
+    width: 250px;
+    height: 290px;
     object-fit: cover;
     border-radius: 10px;
     flex-shrink: 0;
