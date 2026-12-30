@@ -4,9 +4,205 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sonali Rout</title>
+    <style>
+        body {
+            font-family: "Georgia", "Times New Roman", serif;
+            background-color: #ffffff;
+            color: #111111;
+            max-width: 780px;
+            margin: 50px auto;
+            padding: 0 20px;
+            line-height: 1.65;
+        }
+        /* Minimal Top Navigation */
+        nav {
+            border-bottom: 1px solid #111111;
+            padding-bottom: 12px;
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        nav .site-title {
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-decoration: none;
+            color: #111111;
+        }
+        nav .links a {
+            margin-left: 18px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 0.9rem;
+            color: #111111;
+            text-decoration: none;
+        }
+        nav .links a:hover {
+            text-decoration: underline;
+        }
+        /* Header Section */
+        .header {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        .header img {
+            width: 145px;
+            height: 145px;
+            object-fit: cover;
+            filter: grayscale(100%); /* Keeps photo black & white */
+            border: 1px solid #111111;
+        }
+        .header-text {
+            flex: 1;
+            min-width: 250px;
+        }
+        .header-text h1 {
+            margin: 0 0 8px 0;
+            font-size: 1.9rem;
+            font-weight: normal;
+        }
+        .subtitle {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 0.95rem;
+            color: #444444;
+            margin-bottom: 14px;
+        }
+        .profile-links a {
+            display: inline-block;
+            margin-right: 12px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 0.85rem;
+            color: #111111;
+            border: 1px solid #111111;
+            padding: 3px 10px;
+            text-decoration: none;
+        }
+        .profile-links a:hover {
+            background-color: #111111;
+            color: #ffffff;
+        }
+        /* Sections */
+        h2 {
+            font-size: 1.25rem;
+            font-weight: normal;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            border-bottom: 1px solid #cccccc;
+            padding-bottom: 5px;
+            margin-top: 40px;
+            margin-bottom: 16px;
+        }
+        ul {
+            padding-left: 18px;
+        }
+        li {
+            margin-bottom: 12px;
+        }
+        a {
+            color: #111111;
+            text-decoration: underline;
+        }
+        a:hover {
+            background-color: #111111;
+            color: #ffffff;
+            text-decoration: none;
+        }
+        .paper-links a {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 0.8rem;
+            margin-right: 8px;
+            text-decoration: none;
+            border-bottom: 1px solid #111111;
+        }
+        footer {
+            margin-top: 60px;
+            padding-top: 15px;
+            border-top: 1px solid #111111;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 0.8rem;
+            color: #555555;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello, welcome to my website!</h1>
-    <p>Hosted with GitHub Pages.</p>
+
+    <nav>
+        <a href="#" class="site-title">Sonali Rout</a>
+        <div class="links">
+            <a href="#news">News</a>
+            <a href="#publications">Publications</a>
+            <a href="#education">Education</a>
+            <a href="#service">Service</a>
+        </div>
+    </nav>
+
+    <div class="header">
+        <img src="profile.jpg" alt="Sonali Rout" onerror="this.style.display='none'">
+        <div class="header-text">
+            <h1>Sonali Rout</h1>
+            <div class="subtitle">
+                Ph.D. Scholar &bull; Department of Computer Science<br>
+                Your University Name &bull; your.email@university.edu
+            </div>
+            <p>
+                I am a researcher in systems security and program analysis. My work focuses on compiler-assisted instrumentation, control-flow attestation, and securing embedded and cyber-physical systems.
+            </p>
+            <div class="profile-links">
+                <a href="cv.pdf">CV</a>
+                <a href="https://google.com" target="_blank">Google Scholar</a>
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </div>
+
+    <section id="news">
+        <h2>News</h2>
+        <ul>
+            <li><strong>Dec 2026:</strong> Launched my personal academic homepage.</li>
+            <li><strong>Oct 2026:</strong> Presented research on embedded system attestation.</li>
+        </ul>
+    </section>
+
+    <section id="publications">
+        <h2>Publications</h2>
+        <ul>
+            <li>
+                <strong>Paper Title: Runtime Attestation for Embedded Systems</strong><br>
+                <strong>Sonali Rout</strong>, Co-Author One, Co-Author Two<br>
+                <em>Conference / Symposium Name (CONF 2026)</em><br>
+                <span class="paper-links">
+                    <a href="#">[PDF]</a>
+                    <a href="#">[Code]</a>
+                    <a href="#">[BibTeX]</a>
+                </span>
+            </li>
+        </ul>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <ul>
+            <li><strong>Ph.D. in Computer Science</strong>, University Name (2022 – Present)</li>
+            <li><strong>M.Tech / B.Tech in Computer Science</strong>, Previous University (2018 – 2022)</li>
+        </ul>
+    </section>
+
+    <section id="service">
+        <h2>Academic Service</h2>
+        <ul>
+            <li><strong>Artifact Evaluation Committee / Reviewer</strong>, Security Conference (2026)</li>
+        </ul>
+    </section>
+
+    <footer>
+        Sonali Rout &bull; Last updated December 2026
+    </footer>
+
 </body>
 </html>
+
