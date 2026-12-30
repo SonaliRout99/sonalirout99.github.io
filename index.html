@@ -9,7 +9,7 @@
             font-family: "Georgia", "Times New Roman", serif;
             background-color: #ffffff;
             color: #111111;
-            max-width: 780px;
+            max-width: 800px;
             margin: 50px auto;
             padding: 0 20px;
             line-height: 1.65;
@@ -32,7 +32,7 @@
             color: #111111;
         }
         nav .links a {
-            margin-left: 18px;
+            margin-left: 15px;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             font-size: 0.9rem;
             color: #111111;
@@ -46,34 +46,36 @@
             display: flex;
             gap: 30px;
             align-items: flex-start;
-            margin-bottom: 40px;
+            margin-bottom: 35px;
             flex-wrap: wrap;
         }
         .header img {
-            width: 145px;
-            height: 145px;
+            width: 150px;
+            height: 150px;
             object-fit: cover;
-            filter: grayscale(100%); /* Keeps photo black & white */
+            filter: grayscale(100%);
             border: 1px solid #111111;
         }
         .header-text {
             flex: 1;
-            min-width: 250px;
+            min-width: 260px;
         }
         .header-text h1 {
             margin: 0 0 8px 0;
-            font-size: 1.9rem;
+            font-size: 1.95rem;
             font-weight: normal;
         }
         .subtitle {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             font-size: 0.95rem;
-            color: #444444;
+            color: #333333;
             margin-bottom: 14px;
+            line-height: 1.5;
         }
         .profile-links a {
             display: inline-block;
-            margin-right: 12px;
+            margin-right: 10px;
+            margin-bottom: 6px;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             font-size: 0.85rem;
             color: #111111;
@@ -86,8 +88,11 @@
             color: #ffffff;
         }
         /* Sections */
+        section {
+            scroll-margin-top: 25px;
+        }
         h2 {
-            font-size: 1.25rem;
+            font-size: 1.2rem;
             font-weight: normal;
             text-transform: uppercase;
             letter-spacing: 0.06em;
@@ -96,11 +101,25 @@
             margin-top: 40px;
             margin-bottom: 16px;
         }
+        h3 {
+            font-size: 1.02rem;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
         ul {
             padding-left: 18px;
         }
         li {
             margin-bottom: 12px;
+        }
+        .sub-list {
+            margin-top: 6px;
+            margin-bottom: 6px;
+        }
+        .sub-list li {
+            margin-bottom: 4px;
+            font-size: 0.96rem;
         }
         a {
             color: #111111;
@@ -111,12 +130,14 @@
             color: #ffffff;
             text-decoration: none;
         }
-        .paper-links a {
+        .skills-grid p {
+            margin: 6px 0;
+            font-size: 0.96rem;
+        }
+        .date {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            font-size: 0.8rem;
-            margin-right: 8px;
-            text-decoration: none;
-            border-bottom: 1px solid #111111;
+            font-size: 0.88rem;
+            color: #555555;
         }
         footer {
             margin-top: 60px;
@@ -133,10 +154,12 @@
     <nav>
         <a href="#" class="site-title">Sonali Rout</a>
         <div class="links">
-            <a href="#news">News</a>
+            <a href="#activities">Activities</a>
+            <a href="#projects">Projects</a>
             <a href="#publications">Publications</a>
             <a href="#education">Education</a>
-            <a href="#service">Service</a>
+            <a href="#awards">Awards &amp; Roles</a>
+            <a href="#skills">Skills</a>
         </div>
     </nav>
 
@@ -145,64 +168,84 @@
         <div class="header-text">
             <h1>Sonali Rout</h1>
             <div class="subtitle">
-                Ph.D. Scholar &bull; Department of Computer Science<br>
-                Your University Name &bull; your.email@university.edu
+                Ph.D. Candidate, School of Information Technology<br>
+                Indian Institute of Technology Delhi (IITD)<br>
+                Advisor: Prof. Vireshwar Kumar &bull; <a href="mailto:sonalirout105@gmail.com">sonalirout105@gmail.com</a>
             </div>
             <p>
-                I am a researcher in systems security and program analysis. My work focuses on compiler-assisted instrumentation, control-flow attestation, and securing embedded and cyber-physical systems.
+                I am a Ph.D. candidate at IIT Delhi researching <strong>UAV Security</strong>, <strong>Runtime Integrity Verification</strong>, <strong>Control-Flow Integrity (CFI)</strong>, <strong>Control Flow Attestation</strong>, <strong>Remote Attestation</strong>, and <strong>Networks and System Security</strong>. My current work focuses on trusted runtime verification using OP-TEE on embedded platforms and lightweight attestation protocols for multi-UAV swarm systems.
             </p>
             <div class="profile-links">
                 <a href="cv.pdf">CV</a>
-                <a href="https://google.com" target="_blank">Google Scholar</a>
-                <a href="https://github.com" target="_blank">GitHub</a>
                 <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="mailto:sonalirout105@gmail.com">Email</a>
             </div>
         </div>
     </div>
 
-    <section id="news">
-        <h2>News</h2>
+    <section id="activities">
+        <h2>Academic Activities (2026)</h2>
         <ul>
-            <li><strong>Dec 2026:</strong> Launched my personal academic homepage.</li>
-            <li><strong>Oct 2026:</strong> Presented research on embedded system attestation.</li>
+            <li><span class="date">[Dec 6–9, 2026]</span> Participated in <strong>ACM India IndiCS Seminar 5</strong>, <em>"Designing Private and Secure Systems for Humans,"</em> held at Infosys Mangaluru.</li>
+            <li><span class="date">[Oct 2026]</span> Received <strong>Second Runner-up Prize</strong> for Research Poster Presentation at <strong>Google Day @ IIT Delhi</strong>.</li>
+            <li><span class="date">[Oct 2026]</span> Presented a <strong>Three-Minute Research Talk</strong> at the <strong>IIT Delhi Open House</strong>.</li>
+            <li><span class="date">[2026]</span> Presented the research poster <em>"Policy-Guided Enforcement in Unmanned Aerial Vehicles"</em> at <strong>VehicleSec '26</strong>, held alongside the USENIX Security Symposium, Baltimore, USA.</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Research &amp; Course Projects</h2>
+        
+        <h3>Ph.D. Research Projects (Ongoing)</h3>
+        <ul>
+            <li>
+                <strong>Trusted Runtime Attestation for UAV Navigation Systems</strong>
+                <ul class="sub-list">
+                    <li>Designed OP-TEE based runtime integrity verification on NVIDIA Jetson.</li>
+                    <li>Developing secure GPS integrity validation against spoofing attacks.</li>
+                    <li>Investigating control-flow attestation for PX4 / ArduPilot modules.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Scalable Remote Attestation for Swarm UAV Platforms</strong>
+                <ul class="sub-list">
+                    <li>Designing lightweight collective attestation protocols for multi-UAV systems.</li>
+                    <li>Evaluating trust establishment under dynamic swarm topology.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h3>Course Projects (IIT Delhi)</h3>
+        <ul>
+            <li><strong>Privacy Preservation in Federated Learning using Trusted Execution Environment</strong> &mdash; <em>COL788: Advanced Embedded Systems</em></li>
+            <li><strong>Spoofing Email in Sender Authentication in IIT Delhi Webmail</strong> &mdash; <em>SIL765: Network and System Security</em></li>
+            <li><strong>Implementing Systolic Arrays</strong> &mdash; <em>COL718: Architecture of High Performance Computing</em></li>
         </ul>
     </section>
 
     <section id="publications">
-        <h2>Publications</h2>
+        <h2>Publications &amp; Presentations</h2>
         <ul>
             <li>
-                <strong>Paper Title: Runtime Attestation for Embedded Systems</strong><br>
-                <strong>Sonali Rout</strong>, Co-Author One, Co-Author Two<br>
-                <em>Conference / Symposium Name (CONF 2026)</em><br>
-                <span class="paper-links">
-                    <a href="#">[PDF]</a>
-                    <a href="#">[Code]</a>
-                    <a href="#">[BibTeX]</a>
-                </span>
+                <strong>Policy-Guided Enforcement in Unmanned Aerial Vehicles</strong><br>
+                <strong>S. Rout</strong>, V. Kumar<br>
+                <em>VehicleSec, 4th USENIX Symposium on Vehicle Security and Privacy (Poster)</em>, 2026.
             </li>
-        </ul>
-    </section>
-
-    <section id="education">
-        <h2>Education</h2>
-        <ul>
-            <li><strong>Ph.D. in Computer Science</strong>, University Name (2022 – Present)</li>
-            <li><strong>M.Tech / B.Tech in Computer Science</strong>, Previous University (2018 – 2022)</li>
-        </ul>
-    </section>
-
-    <section id="service">
-        <h2>Academic Service</h2>
-        <ul>
-            <li><strong>Artifact Evaluation Committee / Reviewer</strong>, Security Conference (2026)</li>
-        </ul>
-    </section>
-
-    <footer>
-        Sonali Rout &bull; Last updated December 2026
-    </footer>
-
-</body>
-</html>
-
+            <li>
+                <strong>Unfolding Challenges in Securing and Regulating Unmanned Air Vehicles</strong><br>
+                <strong>S. Rout</strong>, V. Kumar<br>
+                <em>arXiv preprint</em>, 2025.
+            </li>
+            <li>
+                <strong>Secure Video Steganographic Model Using Framelet Transform and Elliptic Curve Cryptography</strong><br>
+                <strong>S. Rout</strong>, R.K. Mohapatra<br>
+                <em>Multimedia Tools and Applications</em>, vol. 83, no. 9, pp. 25191–25212, 2024, Springer.
+            </li>
+            <li>
+                <strong>Hiding Sensitive Information in Surveillance Video Without Affecting Nefarious Activity Detection</strong><br>
+                <strong>S. Rout</strong>, R.K. Mohapatra<br>
+                <em>Proc. 2nd Int. Conf. Artificial Intelligence and Signal Processing (AISP)</em>, pp. 1–6, 2022, IEEE.
+            </li>
+            <li>
+                <strong>Video Steganography Using Curvelet Transform and Elliptic Curve Cryptography</strong><br>
