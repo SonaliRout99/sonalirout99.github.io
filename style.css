@@ -1,145 +1,316 @@
-body {
-    font-family: "Georgia", "Times New Roman", serif;
-    background-color: #ffffff;
-    color: #111111;
-    max-width: 800px;
-    margin: 50px auto;
-    padding: 0 20px;
-    line-height: 1.65;
+:root {
+    --bg: #ffffff;
+    --text: #1f2937;
+    --muted: #4b5563;
+    --border: #e5e7eb;
+    --accent: #1d4ed8;
+    --badge-bg: #f3f4f6;
 }
 
-/* Navigation */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sticky Top Navigation */
 nav {
-    border-bottom: 1px solid #111111;
-    padding-bottom: 12px;
-    margin-bottom: 40px;
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid var(--border);
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 14px 20px;
     display: flex;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 15px;
-}
-nav .site-title {
-    font-weight: bold;
-    font-size: 1.2rem;
-    text-decoration: none;
-    color: #111111;
-}
-nav .links a {
-    margin-left: 15px;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 0.9rem;
-    color: #111111;
-    text-decoration: none;
-}
-nav .links a:hover {
-    text-decoration: underline;
+    gap: 12px;
 }
 
-/* Header */
-.header {
+.site-title {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.nav-links {
     display: flex;
-    gap: 30px;
-    align-items: flex-start;
-    margin-bottom: 35px;
+    gap: 20px;
     flex-wrap: wrap;
 }
-.header img {
-    width: 195px;
-    height: 195px;
-    object-fit: cover;
-    /* filter: grayscale(100%); */
-    border: 1px solid #111111;
-}
-.header-text {
-    flex: 1;
-    min-width: 260px;
-}
-.header-text h1 {
-    margin: 0 0 8px 0;
-    font-size: 1.95rem;
-    font-weight: normal;
-}
-.subtitle {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 0.95rem;
-    color: #333333;
-    margin-bottom: 14px;
-    line-height: 1.5;
-}
-.profile-links a {
-    display: inline-block;
-    margin-right: 10px;
-    margin-bottom: 6px;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 0.85rem;
-    color: #111111;
-    border: 1px solid #111111;
-    padding: 3px 10px;
+
+.nav-links a {
+    color: var(--muted);
     text-decoration: none;
-}
-.profile-links a:hover {
-    background-color: #111111;
-    color: #ffffff;
+    font-size: 0.92rem;
+    font-weight: 500;
 }
 
-/* Sections & Typography */
-section {
-    scroll-margin-top: 25px;
+.nav-links a:hover {
+    color: var(--accent);
 }
-h2 {
-    font-size: 1.2rem;
-    font-weight: normal;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    border-bottom: 1px solid #cccccc;
-    padding-bottom: 5px;
-    margin-top: 40px;
-    margin-bottom: 16px;
+
+/* Main Container */
+.container {
+    max-width: 880px;
+    margin: 45px auto;
+    padding: 0 20px;
 }
-h3 {
-    font-size: 1.02rem;
-    font-weight: bold;
-    margin-top: 20px;
-    margin-bottom: 8px;
+
+/* Header & Bio */
+.profile-section {
+    display: flex;
+    gap: 36px;
+    align-items: flex-start;
+    margin-bottom: 48px;
 }
-ul {
-    padding-left: 18px;
+
+.profile-photo {
+    width: 210px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
-li {
-    margin-bottom: 12px;
+
+.profile-bio h1 {
+    margin: 0 0 14px 0;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
 }
-.sub-list {
-    margin-top: 6px;
-    margin-bottom: 6px;
+
+.profile-bio p {
+    margin: 0 0 14px 0;
+    font-size: 0.98rem;
+    color: var(--text);
 }
-.sub-list li {
-    margin-bottom: 4px;
-    font-size: 0.96rem;
+
+.action-links {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 16px;
 }
-a {
-    color: #111111;
-    text-decoration: underline;
+
+.action-links a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 4px 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: #fafafa;
 }
-a:hover {
-    background-color: #111111;
+
+.action-links a:hover {
+    background: var(--accent);
     color: #ffffff;
+    border-color: var(--accent);
+}
+
+/* Sections */
+section {
+    margin-bottom: 46px;
+    scroll-margin-top: 75px;
+}
+
+h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin: 20px 0 8px 0;
+    color: var(--text);
+}
+
+a {
+    color: var(--accent);
     text-decoration: none;
 }
-.date {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 0.88rem;
-    color: #555555;
+
+a:hover {
+    text-decoration: underline;
 }
-.skills-grid p {
-    margin: 6px 0;
+
+/* Scrollable News Box */
+.news-box {
+    max-height: 240px;
+    overflow-y: auto;
+    padding-right: 10px;
+    border-left: 2px solid var(--border);
+    padding-left: 16px;
+}
+
+.news-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.news-list li {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+}
+
+.news-date {
+    font-weight: 600;
+    color: var(--muted);
+    min-width: 85px;
+    font-size: 0.88rem;
+    flex-shrink: 0;
+}
+
+/* Education & Awards Lists */
+.clean-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.clean-list li {
+    margin-bottom: 14px;
     font-size: 0.96rem;
 }
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.item-date {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.item-sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+/* Publications with Venue Badges */
+.pub-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pub-item {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.venue-badge {
+    background-color: var(--badge-bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 3px 8px;
+    border-radius: 5px;
+    min-width: 115px;
+    text-align: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.pub-details {
+    font-size: 0.95rem;
+}
+
+.pub-title {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.pub-authors {
+    color: var(--muted);
+    margin: 2px 0;
+}
+
+.pub-venue {
+    font-style: italic;
+    color: var(--muted);
+}
+
+/* Projects & Skills */
+.bullet-list {
+    padding-left: 20px;
+    margin: 6px 0 14px 0;
+}
+
+.bullet-list li {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.skills-wrap p {
+    margin: 6px 0;
+    font-size: 0.94rem;
+}
+
+/* Footer */
 footer {
+    border-top: 1px solid var(--border);
+    background: #fafafa;
+    padding: 35px 20px;
     margin-top: 60px;
-    padding-top: 15px;
-    border-top: 1px solid #111111;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 0.8rem;
-    color: #555555;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 12px 0;
+}
+
+.copyright {
+    font-size: 0.82rem;
+    margin: 8px 0 0 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 680px) {
+    .profile-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: left;
+    }
+    .pub-item {
+        flex-direction: column;
+        gap: 6px;
+    }
 }
